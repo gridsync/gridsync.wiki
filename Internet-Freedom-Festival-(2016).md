@@ -260,9 +260,11 @@ Participants' responses:
 "GridSync's biggest risk of failure is…"
 Overview:
 * Failure to achieve a critical mass of users because of:
-* Not supporting mobile
-* Not understanding what users are already doing to share files
-* Unusable design
+* * Not supporting mobile
+* * Not understanding what users are already doing to share files
+* * Not understanding real threat models
+* * Unusable design
+* Failure of storage grid or neglect of code
 
 Participants' responses:
 * "Defining its user base narrowly"
@@ -275,16 +277,23 @@ Participants' responses:
 
 
 
-
 "GridSync can solve this through…"
-* "Developing based on conversations with human rights workers"
+Overview:
+* Listening to users who have real needs for this tool
+* Designing simple UI that meets those needs
+* Attracting additional contributors to and funding for the codebase
+
+Participants' responses:
 * "Looking into simple ways that phones can start to integrate with the storage system and then eventually develop a more robust app experience"
 * "Careful attention to UX at each point in experience"
 * "Simplicity of UX"
-* "Awareness of user"
-* "Highly available storage, clear communication of failure scenarios"
-* "Attracting additional contributors and users. Funding"
+* "Developing based on conversations with human rights workers"
 * "Engaging w/ user populations that are very much in need"
+* "Awareness of user"
+* "Attracting additional contributors and users. Funding"
+* "Highly available storage, clear communication of failure scenarios"
+
+
 
 "What other things are we assuming that, if proved false, will cause this project to fail?"
 * "Conflict resolution is not a priority; desktop is primary; admins should be avoided"
