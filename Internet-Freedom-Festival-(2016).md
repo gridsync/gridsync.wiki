@@ -260,10 +260,10 @@ Participants' responses:
 "GridSync's biggest risk of failure is…"
 Overview:
 * Failure to achieve a critical mass of users because of:
-* * Not supporting mobile
-* * Not understanding what users are already doing to share files
-* * Not understanding real threat models
-* * Unusable design
+    * Not supporting mobile
+    * Not understanding what users are already doing to share files
+    * Not understanding real threat models
+    * Unusable design
 * Failure of storage grid or neglect of code
 
 Participants' responses:
