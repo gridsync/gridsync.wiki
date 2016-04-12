@@ -112,44 +112,78 @@ Gridsync - Current Status
 
 ###Assumptions worksheet responses
 
-"I believe GridSync users have a need need to…"
+"I believe GridSync users have a need to…"
+
+Overview:
+* Upload from mobile devices
+* Delete the sent file from their mobile immediately on upload
+* Access their content when they need it, from multiple devices
+* **Conflict: Organizations may have a need to manage access permissions, but one participant felt that GridSync should "manage files w/o administrators and unfair power hierarchies"**
+
+Participants' responses:
 * "Access files across multiple devices."
+* "Document store, share about human rights abuses safely via SMS -> can be jailed just for having info on LGBT"
 * "Share and access information agnostic of having their own devices without fear of harm (specifically not having content on their own device)"
-* "Share files safely"
-* "Share documents safely"
 * "1) Have access to their data when they need it, 2) Privacy"
 * "Manage files w/o administrators and unfair power hierarchies"
 * "Store and share files securely and easily"
-* "Document store, share about human rights abuses safely via SMS -> can be jailed just for having info on LGBT"
+* "Share files safely"
+* "Share documents safely"
+
+
 
 "These needs can be solved by…"
+
+Overview:
+* A minimal smartphone interface or MMS-to-Tahoe-LAFS support for feature phones
+* Automatic backup of all files to the grid
+* Improving usability 
+* Encouraging organizations to donate storage capability
+
+Participants' responses:
 * "Creating a minimal mobile interface."
+* "Generation of files via SMS"
 * "Immediately being able to sync data on devices (especially phone), back-up is automatic, tagging specific content that is backed-up vs other content you have"
-* "Creating a user-friendly, yet secure application"
 * "Having a common repository (encrypted) both offline & online"
+* "Creating a user-friendly, yet secure application"
+* "Being attentive to usability problems, encouraging organizations to donate storage"
 * "1) Striping and re-distrubution -- like RAID, 2) Encryption"
 * "No power hierarchy, no admin, no single point of failure."
-* "Being attentive to usability problems, encouraging organizations to donate storage"
-* "Generation of files via SMS"
+
 
 "The #1 benefit users will get out of GridSync is…"
-* "Redundancy"
-* "Secure storage that can't be traced back to them"
+
+Overview:
+* Secure, redundant storage, independent of provider, which can't be traced back to a contributor
+
+Participants' responses:
 * "Safety"
 * "1) Secure storage and 2) collaboration"
 * "Security -- Privacy"
+* "Secure storage that can't be traced back to them"
+* "Redundancy"
 * "Provider independent storage"
 * Keys per file
 
 "Additional benefits will include…"
-* "Network management capability"
+Overview:
+* Participants did not really agree
+* However, it is worth noting a conflict: again, one participant wanted permissions while Tahoe-LAFS has been designed to avoid permissions 
+
+Participants' responses:
 * "Collaboration and managing who has access, including granting different levels of access of certain files & folders"
-* "Simplicity, usability, access from various devices"
 * "Cost, reliability"
-* "Ciphertext storage, high availability"
+* "Simplicity, usability, access from various devices"
 * "Peace of mind"
+* "Network management capability"
+* "Ciphertext storage, high availability"
+
 
 "GridSync's initial users will be…"
+Overview:
+* Human rights workers, journalists, activists
+
+Participants' responses:
 * "Human rights workers"
 * "HR focused journalists -> with large content files like photos & video (but this needs to support mobile)"
 * "Anyone in need of simple, safe sharing (journals, human rights activists)"
