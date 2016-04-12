@@ -118,7 +118,7 @@ Overview:
 * Upload from mobile devices
 * Delete the sent file from their mobile immediately on upload
 * Access their content when they need it, from multiple devices
-* **Conflict: Organizations may have a need to manage access permissions, but one participant felt that GridSync should "manage files w/o administrators and unfair power hierarchies"**
+* Conflict: Organizations may have a need to manage access permissions, but one participant felt that GridSync should "manage files w/o administrators and unfair power hierarchies"
 
 Participants' responses:
 * "Access files across multiple devices."
@@ -129,7 +129,6 @@ Participants' responses:
 * "Store and share files securely and easily"
 * "Share files safely"
 * "Share documents safely"
-
 
 
 "These needs can be solved by…"
@@ -192,58 +191,89 @@ Participants' responses:
 * "Anyone with their own laptop/desktop computer"
 * "People with a higher need for safety"
 
-(Discussion: "diffusion of innovation" - book - must read!)
+(Discussion: Gus suggests reading [Diffusion of Innovations](http://www.amazon.com/Diffusion-Innovations-5th-Everett-Rogers/dp/0743222091/) (or the Cliff's Notes, aka [The Tipping Point](http://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624)) to understand how later adopters observe early adopters to decide if they should use a technology.)
 
 "We will reach them through…"
+Overview:
+* Reaching out to NGOs, local trainers, and internet freedom advocacy groups
+* Social media
+
+Participants' responses:
 * "Outreach directly to allies like providers, NGOs, etc."
 * "Local trainers -> focused on journalists. Maybe partner with WITNESS or other groups that advise?"
+* "Internet freedom advocacy groups."
+* "Internet freedom loving organizations already working in their communities"
+* "Internet freedom community"
 * "Word-of-mouth via supporters, social media"
 * "Email, phone, in person"
 * "Social media, mailing lists"
-* "Internet freedom advocacy groups."
-* "Internet freedom community"
-* "Internet freedom loving organizations already working in their communities"
 
 (Discussion: notice that there is work associated with outreach; this doesn’t JUST HAPPEN on its own)
 
 "The people we expect will observe and follow our initial users in their communities will be…"
+Overview:
+* Journalists
+* Populations who human rights workers work with
+* Activists and student unions
+
+Participants' responses:
 * "Populations that human rights workers work with, trainers/introducers"
-* "Mainstream journalists and other amateur freelancers beginning to cover conflict regions and others starting to work on HR (direct beneficiaries)"
-* "Those who find such a sharing app useful but don't have the same level of security needs as oppressed groups or individuals"
-* "Human rights defenders, activists, student unions (power users)"
-* "Governments"
 * "Trainers or advocacy groups."
+* "Human rights defenders, activists, student unions (power users)"
+* "Mainstream journalists and other amateur freelancers beginning to cover conflict regions and others starting to work on HR (direct beneficiaries)"
+* "Governments"
 * "Internet activists, tech-oriented friends of power users"
 * "Direct beneficiaries of human rights program, people who see success with others and try it themselves"
+* "Those who find such a sharing app useful but don't have the same level of security needs as oppressed groups or individuals"
 
 "GridSync's primary competition will be…"
+Overview:
+* Dropbox, Box, Google Drive, and other commercially-available cloud services
+* USB and external drives
+
+Participants' responses:
 * "Dropbox"
 * "Dropbox, Google Drive, USB keys, external hard drives"
-* "Probably not Box, Dropbox, but other smaller apps w/o all the enterprise features"
 * "Google Drive"
 * "Existing clouds, Microsoft One"
+* "Probably not Box, Dropbox, but other smaller apps w/o all the enterprise features"
 * "Dropbox doesn't provide end2end crypto."
 * "Dropbox, Google Drive, Box, Sparkleshare, Seafile, Syncthing, Maidsafe, Ethereum, Storj"
 
 (Discussion: In Zimbabwe, we are trying to demystify bitcoin; still conceived as financial. perhaps look at mobile money because people already trust and are confident)
 
 "We will ensure users use GridSync instead by…"
+Overview:
+* Direct outreach through NGOs and trainers
+* Ensuring it is available across commonly-used devices
+* Clearly outlining what GridSync does and its advantages
+
+Participants' responses:
 * "Direct outreach to NGOs"
-* "Help them understand how this is secure by not being on their device"
-* "Ensuring ease of use cross-device & confidence in searching for the application"
 * "Recommending it in digital security training"
+* "Ensuring ease of use cross-device & confidence in searching for the application"
+* "Help them understand how this is secure by not being on their device"
 * "More awareness, clearing outlining advantages"
 * "Advocating for encryption"
 * "Emphasizing the importance of privacy, crypto"
 
 "GridSync's biggest risk of failure is…"
+Overview:
+* Failure to achieve a critical mass of users because of:
+* Not supporting mobile
+* Not understanding what users are already doing to share files
+* Unusable design
+
+Participants' responses:
 * "Defining its user base narrowly"
 * "Not supporting mobile or what populations are using to capture & share info"
 * "Technical expertise needed to use it"
-* "Lack of critical mass of users"
-* "Technical design not matching threat models. Storage grid failure"
-* "Neglect of code, lack of adoption"
 * "User resistance; not wanting to use something new"
+* "Lack of critical mass of users"
+* "Neglect of code, lack of adoption"
+* "Technical design not matching threat models. Storage grid failure"
+
+
 
 
 "GridSync can solve this through…"
