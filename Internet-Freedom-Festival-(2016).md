@@ -354,7 +354,7 @@ Design studio
 ![Design sketch 6](https://raw.githubusercontent.com/gridsync/gridsync/master/misc/IFF%202016/Design%20sketch%206.jpg)
 
 
-##Afterthoughts
+##Chris's afterthoughts
 
 * A running theme/sentiment (particularly on day 1) was that Gridsync's lack of a mobile application will inhibit global adoption and/or exclude users. [Qt](https://www.qt.io/) (the toolkit presently used by Gridsync) and/or [Kivy](https://kivy.org/) (a python graphical library that runs on mobile) might facilitate mobile development, however, at this stage (i.e., as a single unpaid developer currently supporting three platforms), a native mobile experience would take a considerable amount of time to complete. Currently, mobile users can access Tahoe-LAFS via its web UI, however, this is not ideal either: Tahoe-LAFS gateways lack authentication/accounting, lack a mobile-friendly layout, require the user to trust the host, and, depending on the use-case, may require additional network configuration measures (e.g., for NAT traversal). Although mobile-support is a worthy and desirable goal, much more work is required to realize it.
 
