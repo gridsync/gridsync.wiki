@@ -24,7 +24,7 @@ Contributors:
 
 ####User Personas (SecondMuse)
 
-SecondMuse discusses LGBT Activists in Uganda and Journalists in Tunisia
+SecondMuse presents personas representing LGBT activists in Uganda and journalists in Tunisia
 
 **"James"** - LGBT activist in Uganda, intake manager for NGO offering services to LGBT youth
 * Can’t reveal identity or openly promote LGBT rights or membership in that community (either self or outwardly identified as)
