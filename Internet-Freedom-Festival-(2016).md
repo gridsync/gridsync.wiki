@@ -280,8 +280,9 @@ Participants' responses:
 "GridSync can solve this through…"
 Overview:
 * Listening to users who have real needs for this tool
-* Designing simple UI that meets those needs
+* Designing simple UI that meets those needs, particularly for mobile
 * Attracting additional contributors to and funding for the codebase
+* Clear communication in scenarios when the grid fails
 
 Participants' responses:
 * "Looking into simple ways that phones can start to integrate with the storage system and then eventually develop a more robust app experience"
@@ -296,14 +297,24 @@ Participants' responses:
 
 
 "What other things are we assuming that, if proved false, will cause this project to fail?"
-* "Conflict resolution is not a priority; desktop is primary; admins should be avoided"
-* "There's enough info about what Gridsync can and can't do so some can make their own decisions about using it, there's critical mass that cares about security, nodes are always trusted users, focus on desktop"
-* "Misunderstanding user journey / user needs, also level of user expertise"
+Overview:
+* GridSync is built for constant, high-bandwidth internet availability
+* It is not a priority to resolve file conflicts
+* Organizations will not want to have administrators
+* Users have high awareness of security issues, and a high level of skill
+* Common problems like key loss or poor availability may lead users to abandon the service
+* The developers currently understand users' threat model
+
+Participants' responses:
 * "Dependence on internet or uses high bandwidth"
+* "Misunderstanding user journey / user needs, also level of user expertise"
+* "Conflict resolution is not a priority; desktop is primary; admins should be avoided"
+* "Designing for early adopters and power users won't necessarily translate to broader population"
+* "There's enough info about what Gridsync can and can't do so some can make their own decisions about using it, there's critical mass that cares about security, nodes are always trusted users, focus on desktop"
 * "Users encrypt their data; users care about security"
 * "Threat model mismatch is a serious concern"
 * "Common pitfalls (e.g., key loss, poor availability of storage servers) may lead to bad reputation"
-* "Designing for early adopters and power users won't necessarily translate to broader population"
+
 
 "We will know GridSync has succeeded when we see…"
 * "Amnesty International relying on it, UN relying on it"
