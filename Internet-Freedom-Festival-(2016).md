@@ -165,9 +165,6 @@ Participants' responses:
 * Keys per file
 
 "Additional benefits will include…"
-Overview:
-* Participants did not really agree
-* However, it is worth noting a conflict: again, one participant wanted permissions while Tahoe-LAFS has been designed to avoid permissions 
 
 Participants' responses:
 * "Collaboration and managing who has access, including granting different levels of access of certain files & folders"
@@ -179,6 +176,7 @@ Participants' responses:
 
 
 "GridSync's initial users will be…"
+
 Overview:
 * Human rights workers, journalists, activists
 
@@ -194,6 +192,7 @@ Participants' responses:
 (Discussion: Gus suggests reading [Diffusion of Innovations](http://www.amazon.com/Diffusion-Innovations-5th-Everett-Rogers/dp/0743222091/) (or the Cliff's Notes, aka [The Tipping Point](http://www.amazon.com/Tipping-Point-Little-Things-Difference/dp/0316346624)) to understand how later adopters observe early adopters to decide if they should use a technology.)
 
 "We will reach them through…"
+
 Overview:
 * Reaching out to NGOs, local trainers, and internet freedom advocacy groups
 * Social media
@@ -211,6 +210,7 @@ Participants' responses:
 (Discussion: notice that there is work associated with outreach; this doesn’t JUST HAPPEN on its own)
 
 "The people we expect will observe and follow our initial users in their communities will be…"
+
 Overview:
 * Journalists
 * Populations who human rights workers work with
@@ -227,6 +227,7 @@ Participants' responses:
 * "Those who find such a sharing app useful but don't have the same level of security needs as oppressed groups or individuals"
 
 "GridSync's primary competition will be…"
+
 Overview:
 * Dropbox, Box, Google Drive, and other commercially-available cloud services
 * USB and external drives
@@ -243,6 +244,7 @@ Participants' responses:
 (Discussion: In Zimbabwe, we are trying to demystify bitcoin; still conceived as financial. perhaps look at mobile money because people already trust and are confident)
 
 "We will ensure users use GridSync instead by…"
+
 Overview:
 * Direct outreach through NGOs and trainers
 * Ensuring it is available across commonly-used devices
@@ -258,6 +260,7 @@ Participants' responses:
 * "Emphasizing the importance of privacy, crypto"
 
 "GridSync's biggest risk of failure is…"
+
 Overview:
 * Failure to achieve a critical mass of users because of:
     * Not supporting mobile
@@ -278,6 +281,7 @@ Participants' responses:
 
 
 "GridSync can solve this through…"
+
 Overview:
 * Listening to users who have real needs for this tool
 * Designing simple UI that meets those needs, particularly for mobile
@@ -317,13 +321,15 @@ Participants' responses:
 
 
 "We will know GridSync has succeeded when we see…"
+
+Participants' responses:
 * "Amnesty International relying on it, UN relying on it"
-* "Referenced in major publications, others building addons to Gridsync"
-* "Average users are using the app confidently (confident in using it and its security)"
 * "it being used in developing countries :-)"
-* "Exponential uptake of the service"
 * "High risk people use it w/o failure paths. Much adoption by average users"
+* "Exponential uptake of the service"
+* "Average users are using the app confidently (confident in using it and its security)"
 * "Widespread adoption or a single 'success' story that couldn't have done without"
+* "Referenced in major publications, others building addons to Gridsync"
 * "Growth of development team"
 
 ###Failure risks
