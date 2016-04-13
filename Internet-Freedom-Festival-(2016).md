@@ -30,7 +30,7 @@ SecondMuse presents personas representing LGBT activists in Uganda and journalis
 * Can’t reveal identity or openly promote LGBT rights or membership in that community (either self or outwardly identified as)
 * Uses analog phone, smart phone, laptop; multiple Facebook profiles, WhatsApp is ‘safest’
 
-**"Nour"** - independent blogger, inspired by revolution
+**"Nour"** - independent Tunisian blogger, inspired by revolution
 * Concerned with getting caught by the police
 * Online activity may be under surveillance, Facebook page has been hacked
 * Deletes Facebook message history, arranges face-to-face meeting, changes password regularly
