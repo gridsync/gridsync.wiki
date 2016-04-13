@@ -31,7 +31,7 @@ SecondMuse presents personas representing LGBT activists in Uganda and journalis
 * Uses analog phone, smart phone, laptop; multiple Facebook profiles, WhatsApp is ‘safest’
 
 **"Nour"** - independent Tunisian blogger, inspired by revolution
-* Concerned with getting caught by the police
+* Concerned with getting caught by the police and pictures, source contact info, articles in progress confiscated
 * Online activity may be under surveillance, Facebook page has been hacked
 * Deletes Facebook message history, arranges face-to-face meeting, changes password regularly
 
@@ -50,10 +50,10 @@ KICTAnet experience
 * Challenges are very similar to that of James and those already discussed
 * In place of WhatsApp, we are using Telegram because it is ‘more secure’
 * There is a challenge in terms of you are limited to use the tools that those in your social network are using
-* We also have an issue of devices, we are still heavily dependent on SMS;
+* We also have an issue of devices, we are still heavily dependent on SMS
 
 Problems with current apps
-* Most of the current apps - 100% - depend on the internet. That doesn’t work in many situations
+* Most of the current apps - 100% - depend on on-demand internet access. But in Africa, connectivity is limited.
 * Perception when things are developed by Westerners there’s a lack of trust.
 * Also perceived that anti-virus and other apps slow down your system
 * Need to design for SMS style communications - can’t count on future technology coming soon
