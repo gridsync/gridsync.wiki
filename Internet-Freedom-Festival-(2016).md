@@ -80,10 +80,10 @@ Tahoe-LAFS: Overview
 * A secure, decentralized data store
 * Designed under the “Principle of Least Authority” (each part of the system need only operate with the least amount of privileged necessary to accomplish a given task)
 * Features:
-** “Provider-independent” security
-** Erasure coding for fault-tolerance (i.e., configurable levels of redundancy)
-** Cryptographic capabilities for granular access control (e.g., separate keys/'capabilities' for read/write access, individual files files/directories; can 'diminish' a capability to, e.g., provide read-only access)
-** “Magic Folders” (forthcoming) – folder sync
+    * “Provider-independent” security
+    * Erasure coding for fault-tolerance (i.e., configurable levels of redundancy)
+    * Cryptographic capabilities for granular access control (e.g., separate keys/'capabilities' for read/write access, individual files files/directories; can 'diminish' a capability to, e.g., provide read-only access)
+    * “Magic Folders” (forthcoming) – folder sync
 * Typical usage: friends pooling together storage resources to form a storage "grid"
 
 (Discussion: Strive to remove single points of failures; if keys are on the laptop and it is stolen, it’s no longer secure)
