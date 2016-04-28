@@ -1,13 +1,13 @@
 Adapted from records posted to [the IFF's "UI and Usability Jam Sessions" wiki page](https://internetfreedomfestival.org/wiki/index.php/UI_and_Usability_Jam_Sessions); modifications made here should be posted back to the IFF wiki.
 
 Links:
-* [GridSync design workshop plans](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/GridSync%20design%20workshop%20plans.pdf) (Gus Andrews)
+* [Gridsync design workshop plans](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/GridSync%20design%20workshop%20plans.pdf) (Gus Andrews)
 * [Gridsync overview slides](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/IFF%202016%20slides.pdf) (Chris Wood)
 
 
 ##Day 1 (March 2, 2016)
 
-Discussion of the GridSync app, personas appropriate to it, its current state, and desired features for the future.
+Discussion of the Gridsync app, personas appropriate to it, its current state, and desired features for the future.
 
 Presenters:
 * Gus Andrews (Simply Secure)
@@ -22,7 +22,7 @@ Contributors:
 * Mwendwa Kivuva
 
 
-####User Personas (SecondMuse)
+####User Personas (SecondMuse):
 
 SecondMuse presents personas representing LGBT activists in Uganda and journalists in Tunisia
 
@@ -35,16 +35,18 @@ SecondMuse presents personas representing LGBT activists in Uganda and journalis
 * Online activity may be under surveillance, Facebook page has been hacked
 * Deletes Facebook message history, arranges face-to-face meeting, changes password regularly
 
-(this is modified based on session needs from bigger body of work. More in depth can be found: http://internetfreedom.secondmuse.com/)
+(Note from SecondMuse: this is based on session needs from a bigger body of work. More in depth can be found: http://internetfreedom.secondmuse.com/)
 
 **Discussion**
 
 LGBT in Zimbabwe
-* Not illegal, but very vocal president against community therefore perceived as ‘illegal’ Risk of ‘exposure’ when photos, data, messages are stolen and leaked to the public
+* Not strictly illegal, but perceived as such due to vocal efforts (from president, etc.) against the LGBT community
+* Risk of exposure when photos, data, messages are stolen and leaked to the public
 
 Journalists in Zimbabwe
-* Working toward 2018 election; currently is a ‘life’ president; he’s 92 and his wife is currently working to become next president
-* No device to allow journalists, other to take a photo, store it securely, then upload it later, safely.
+* Working toward 2018 election
+* Current president is a "life" president ("he’s 92 and his wife is currently working to become next president") 
+* No device to allow journalists, etc. to take a photo, store it securely, then upload it later, safely.
 
 KICTAnet experience
 * Challenges are very similar to that of James and those already discussed
@@ -62,53 +64,77 @@ Problems with current apps
 
 Solutions
 * Freedom phone allows to call in to document and share information
-* Frontline SMS Currently putting things in bundles i.e. pay $3 for unlimited WhatsApp, Facebook, Twitter, but not unlimited access to Internet, etc.
-* We want to push Signal in upcoming training
+* Frontline SMS (currently putting things in bundles, e.g., pay $3 for unlimited WhatsApp, Facebook, Twitter, but not unlimited access to Internet)
+* Trainers want to push Signal Private Messenger
 
 ###Gridsync overview (Chris)
 
-Slides available [here](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/IFF%202016%20slides.pdf).
+Slides/screenshots available [here](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/IFF%202016%20slides.pdf).
 
-What is it?
-* cross-platform GUI for Tahoe-LAFS - the Least Authority File Store
-* comparative to: bittorrent sync, sparkleshare, googledocs, dropbox
-* goal: to make secure, distributed ‘cloud’ storage easy and accessible for non-technical users
+Gridsync: What is it?
+* A cross-platform GUI for Tahoe-LAFS – the Least Authority File Store
+* Comparative to: Dropbox, BitTorrent Sync, Google Drive, Seafile, SparkleShare
+* Goal: To make secure, distributed “cloud” storage easy and accessible for non-technical users
 
-Tahoe-LAFS:
-* secure, decentralized data store
-* designed under ‘Principle of Least Authority’ - each part has the least amount of access; provider independent security
-* Erasure coding for fault-tolerance
-* Cryptographic capabilities for granular access control
-* keys are attached to the file NOT the person
-* ‘Magic Folders’ - folder sync forthcoming
-* Diminishing access - typically read/write, but can share in read only
-* usage: friends pool together storage resources to form a storage ‘grid’; certain number of people need to be online (configurable) to share files; fewer people will take longer time
-* Single point of failure - remove them. If keys are on the laptop and it is stolen, it’s no longer secure.
+Tahoe-LAFS: Overview
+* A secure, decentralized data store
+* Designed under the “Principle of Least Authority” (each part of the system need only operate with the least amount of privileged necessary to accomplish a given task)
+* Features:
+** “Provider-independent” security
+** Erasure coding for fault-tolerance (i.e., configurable levels of redundancy)
+** Cryptographic capabilities for granular access control (e.g., separate keys/'capabilities' for read/write access, individual files files/directories; can 'diminish' a capability to, e.g., provide read-only access)
+** “Magic Folders” (forthcoming) – folder sync
+* Typical usage: friends pooling together storage resources to form a storage "grid"
 
-Tahoe-LAFS UX Issues
+(Discussion: Strive to remove single points of failures; if keys are on the laptop and it is stolen, it’s no longer secure)
+
+Tahoe-LAFS: Usability issues
 * Command-line interface
-* no native/standalone packages on OSX or Winders (user must install python, a compiler, build from source)
-* Manual configuration required - highly technical
+* No native/standalone packages on OS X or Windows (user must install python, a compiler, build from source)
+* Manual configuration required (i.e., hand-editing text files)
+* Highly technical documentation
 
-Gridsync Operating Principles
-* No command-line; provide GUI
-* No manual compilation; provide native packages with all dependencies
+(See Gus' critique of Tahoe-LAFS and the CLI in general: http://gandre.ws/blog/blog/2015/04/07/why-the-command-line-is-not-usable/)
+
+Gridsync's operating principles:
+* No command-line; provide a GUI
+* No manual compilation; provide native packages with all dependencies included
 * No hand editing text files; guide the user through configuration
-* No technical documentation; make functionality self-evident or ‘speak the users language’
+* No technical documentation; make functionality self-evident or "speak the user's language"
 
-Development Choices
-* Language is Python: used by Tahoe-LAFS, easy to learn, strong community, memory safe as opposed of qt or c++
-* Graphical toolkit is Qt5: well supported, desktop platforms and mobile; provides native look & feel; scales with high resolution / retina displays
-* excellent documentation
-* Provides drag & drop tools for prototyping interfaces (Qt Designer)
+Gridsync development Choices:
+* Language: Python
+** Used by Tahoe-LAFS
+** Relatively easy to learn, strong community
+** Memory safe
+* Graphical toolkit: Qt
+** Well-supported on all desktop platforms (including mobile)
+** Emulates underlying platform widgets to provide “native” look & feel
+** Scales with high-resolution (“retina”) displays
+** Excellent documentation
+** Provides drag & drop tools for rapidly prototyping interfaces (Qt Designer)
 
-Gridsync - Current Status
-* experimental/alpha - do not use!
-* working: native packaging, simple installation, basic setup wizard, simple automated backups/snapshots, desktop notifications, semi-reproducible builds
+(Aside: Chris doesn't want a Web UI; the browser does too much; risk of cross-site scripting attacks; caps stored in browser history; we can't ensure the user doesn't have malicious browser addons installed, etc.)
 
-**Discussion**
-* can’t make any guarantee if your device is NOT secure i.e. shared laptops, etc.
-* want to dig into the idea of being able to pull back access to file after it has been granted
+Gridsync: current status
+* Experimental/"alpha" (do not use!)
+* What's done / mostly working:
+** Native packaging (.dmg/.app for OS X, .exe for Windows) with all dependencies included, including Tahoe-LAFS
+** Simple installation (“Drag Gridsync.app into your Applications folder”) and running (“Double-click Gridsync.exe”)
+** Basic setup wizard with pre-configured storage providers
+** Simple automated backups/snapshots
+** Desktop notifications
+** Semi-reproducible builds (python bits only)
+
+Gridsync: UI/UX that's missing/needed:
+* Managing (adding, removing) storage grids
+* Managing (adding, removing) folders
+* Sharing and accepting folder invites (including revocation)
+* Status updates (sync progress, ‘shares’ map)
+* Browsing file history/snapshots(?)
+
+(Discussion: we can't guarantee security of files if client device/endpoint (e.g., laptop) device is not secure -- e.g., shared laptops, keyloggers, etc. Revocation of access is a problem that needs to be discussed further..)
+
 
 ###Assumptions worksheet responses
 
