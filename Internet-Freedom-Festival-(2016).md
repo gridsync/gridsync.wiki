@@ -104,27 +104,27 @@ Gridsync's operating principles:
 
 Gridsync development Choices:
 * Language: Python
-** Used by Tahoe-LAFS
-** Relatively easy to learn, strong community
-** Memory safe
+    * Used by Tahoe-LAFS
+    * Relatively easy to learn, strong community
+    * Memory safe
 * Graphical toolkit: Qt
-** Well-supported on all desktop platforms (including mobile)
-** Emulates underlying platform widgets to provide “native” look & feel
-** Scales with high-resolution (“retina”) displays
-** Excellent documentation
-** Provides drag & drop tools for rapidly prototyping interfaces (Qt Designer)
+    * Well-supported on all desktop platforms (including mobile)
+    * Emulates underlying platform widgets to provide “native” look & feel
+    * Scales with high-resolution (“retina”) displays
+    * Excellent documentation
+    * Provides drag & drop tools for rapidly prototyping interfaces (Qt Designer)
 
 (Aside: Chris doesn't want a Web UI; the browser does too much; risk of cross-site scripting attacks; caps stored in browser history; we can't ensure the user doesn't have malicious browser addons installed, etc.)
 
 Gridsync: current status
 * Experimental/"alpha" (do not use!)
 * What's done / mostly working:
-** Native packaging (.dmg/.app for OS X, .exe for Windows) with all dependencies included, including Tahoe-LAFS
-** Simple installation (“Drag Gridsync.app into your Applications folder”) and running (“Double-click Gridsync.exe”)
-** Basic setup wizard with pre-configured storage providers
-** Simple automated backups/snapshots
-** Desktop notifications
-** Semi-reproducible builds (python bits only)
+    * Native packaging (.dmg/.app for OS X, .exe for Windows) with all dependencies included, including Tahoe-LAFS
+    * Simple installation (“Drag Gridsync.app into your Applications folder”) and running (“Double-click Gridsync.exe”)
+    * Basic setup wizard with pre-configured storage providers
+    * Simple automated backups/snapshots
+    * Desktop notifications
+    * Semi-reproducible builds (python bits only)
 
 Gridsync: UI/UX that's missing/needed:
 * Managing (adding, removing) storage grids
