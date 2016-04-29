@@ -39,24 +39,24 @@ Overview:
     * Early vs. second-wave adopters
 * Challenge: Africa (and journalism in this case) is seriously mobile-first.
 * Things to know about users:
-* * Human rights abuses orgs have specific rules for data retention and documentation
-* * * Conflict: Organizations may have a need to manage access permissions, but one participant felt that GridSync should "manage files w/o administrators and unfair power hierarchies"
-* * Users actually understand that mobile is not secure. Let them make decisions about what they’re using.
-* * * That’s not your job to decide. They’re going to end up using Dropbox if we don’t do what they want.
-* * On-demand internet access in Africa and the Middle East is very rare.
-* * *  Also: expensive.
-* * * Also: Slow.
+    * Human rights abuses orgs have specific rules for data retention and documentation
+        * Conflict: Organizations may have a need to manage access permissions, but one participant felt that GridSync should "manage files w/o administrators and unfair power hierarchies"
+    * Users actually understand that mobile is not secure. Let them make decisions about what they’re using.
+        * That’s not your job to decide. They’re going to end up using Dropbox if we don’t do what they want.
+    * On-demand internet access in Africa and the Middle East is very rare.
+        *  Also: expensive.
+        * Also: Slow.
 * Desired features:
-* * Can work on shared computers
-* * Want immediate delete once it’s backed up to grid
-* * Strip metadata to protect users from being identified
+    * Can work on shared computers
+    * Want immediate delete once it’s backed up to grid
+    * Strip metadata to protect users from being identified
 * Things not to worry about
-* * Keyloggers (that’s the OS’s job; talk to Qubes or Tails)
-* * Trust
+    * Keyloggers (that’s the OS’s job; talk to Qubes or Tails)
+    * Trust
 
 * Folder sharing:
-* * currently long, clickable and/or copy-pasted
-* * future solutions: shorter links/codes to send via mobile
+    * currently long, clickable and/or copy-pasted
+    * future solutions: shorter links/codes to send via mobile
 
 
 What does T-L/GridSync offer?
