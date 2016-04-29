@@ -1,8 +1,3 @@
-TO DO before meeting:
-Gus: mail Pat/Warner and have him make a case for people to show up to meeting.
-Gus: Lean on Zooko to show up
-Gus: get Glyph into T-L channel to talk about QT/GPL issues
-Gus: Loop in Katey and/or Roxanne?
 
 
 **"GridSync's initial users will be…"**
