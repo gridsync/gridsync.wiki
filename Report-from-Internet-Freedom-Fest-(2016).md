@@ -29,14 +29,14 @@ Overview:
 
 Overview:
 * Dropbox, Box, Google Drive, and other commercially-available cloud services
-* * or their smaller competitor
+    * or their smaller competitor
 * USB and external drives
 
 **Agenda:**
 
 * Key user base to focus on is the journalism and human rights work communities. Primarily in Africa.
-* * Note specificity of use case
-* * Early vs. second-wave adopters
+    * Note specificity of use case
+    * Early vs. second-wave adopters
 * Challenge: Africa (and journalism in this case) is seriously mobile-first.
 * Things to know about users:
 * * Human rights abuses orgs have specific rules for data retention and documentation
