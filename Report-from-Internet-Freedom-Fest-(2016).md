@@ -60,7 +60,7 @@ Overview:
     * or their smaller competitor
 * USB and external drives
 
-# **Agenda:**
+# **About these user groups**
 
 * Key user base to focus on is the journalism and human rights work communities. Primarily in Africa.
     * Note specificity of use case
@@ -74,19 +74,21 @@ Overview:
     * On-demand internet access in Africa and the Middle East is very rare.
         * Also: expensive.
         * Also: Slow.
-* Desired features:
-    * Can work on shared computers
-    * Want immediate delete once it’s backed up to grid
-    * Strip metadata to protect users from being identified
-* Things not to worry about
-    * Keyloggers (that’s the OS’s job; talk to Qubes or Tails)
-    * Trust
-* Folder sharing:
-    * currently long, clickable and/or copy-pasted
-    * future solutions: shorter links/codes to send via mobile
 
 
 ## Identifying priorities:
+
+### Desired features
+    * Can work on shared computers
+    * Want immediate delete once it’s backed up to grid
+    * Strip metadata to protect users from being identified
+### Things not to worry about
+    * Keyloggers (that’s the OS’s job; talk to Qubes or Tails)
+    * Trust
+### Folder sharing:
+    * currently long, clickable and/or copy-pasted
+    * future solutions: shorter links/codes to send via mobile
+
 
 ### What does T-L/GridSync offer?
 * Redundancy
@@ -97,6 +99,19 @@ Overview:
 * Version control/history
 
 
+# Design studio
+
+![Design sketch 1](https://raw.githubusercontent.com/gridsync/gridsync/master/misc/IFF%202016/Design%20sketch%201.jpg)
+
+![Design sketch 2](https://raw.githubusercontent.com/gridsync/gridsync/master/misc/IFF%202016/Design%20sketch%202.jpg)
+
+![Design sketch 3](https://raw.githubusercontent.com/gridsync/gridsync/master/misc/IFF%202016/Design%20sketch%203.jpg)
+
+![Design sketch 4](https://raw.githubusercontent.com/gridsync/gridsync/master/misc/IFF%202016/Design%20sketch%204.jpg)
+
+![Design sketch 5](https://raw.githubusercontent.com/gridsync/gridsync/master/misc/IFF%202016/Design%20sketch%205.jpg)
+
+![Design sketch 6](https://raw.githubusercontent.com/gridsync/gridsync/master/misc/IFF%202016/Design%20sketch%206.jpg)
 
 Adapted from records posted to [the IFF's "UI and Usability Jam Sessions" wiki page](https://internetfreedomfestival.org/wiki/index.php/UI_and_Usability_Jam_Sessions); modifications made here should be posted back to the IFF wiki.
 
