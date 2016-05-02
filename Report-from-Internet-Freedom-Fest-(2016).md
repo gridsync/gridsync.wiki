@@ -30,13 +30,13 @@ We will know GridSync has succeeded when we see ________________________________
 
 ## **"GridSync's initial users will be…"**
 
-Overview:
-* Human rights workers, journalists, activists
+* Human rights workers
+* Journalists
+* Activists
 
 
 ## **"The people we expect will observe and follow our initial users in their communities will be…"**
 
-Overview:
 * Journalists
 * Populations who human rights workers work with
 * Activists and student unions
@@ -44,7 +44,6 @@ Overview:
 
 ## **"GridSync's biggest risk of failure is…"**
 
-Overview:
 * Failure to achieve a critical mass of users because of:
     * Not supporting mobile
     * Not understanding what users are already doing to share files
@@ -55,7 +54,6 @@ Overview:
 
 ## **"GridSync's primary competition will be…"**
 
-Overview:
 * Dropbox, Box, Google Drive, and other commercially-available cloud services
     * or their smaller competitor
 * USB and external drives
@@ -78,25 +76,24 @@ Overview:
 
 ## Identifying priorities:
 
-### Desired features
-    * Can work on shared computers
-    * Want immediate delete once it’s backed up to grid
-    * Strip metadata to protect users from being identified
-### Things not to worry about
-    * Keyloggers (that’s the OS’s job; talk to Qubes or Tails)
-    * Trust
-### Folder sharing:
-    * currently long, clickable and/or copy-pasted
-    * future solutions: shorter links/codes to send via mobile
-
+### These users' desired features
+* Can work on shared computers
+* Want immediate delete once it’s backed up to grid
+* Strip metadata to protect users from being identified
 
 ### What does T-L/GridSync offer?
 * Redundancy
 * Don’t have to trust any host
 * GridSync offers a front-end
 
-### What does T-L/GridSync NOT offer?
-* Version control/history
+### Things *not* to work on
+* Version control/history (this could maybe come later, but it's not for the minimum viable product)
+* Keyloggers (that’s the OS’s job; talk to Qubes or Tails)
+* Trust (this is up to the users to determine.)
+
+### Folder sharing:
+* currently long, clickable and/or copy-pasted
+* future solutions: shorter links/codes to send via mobile
 
 
 # Design studio
