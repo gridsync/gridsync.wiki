@@ -86,12 +86,14 @@ Overview:
     * future solutions: shorter links/codes to send via mobile
 
 
-## What does T-L/GridSync offer?
+## Identifying priorities:
+
+### What does T-L/GridSync offer?
 * Redundancy
 * Don’t have to trust any host
 * GridSync offers a front-end
 
-## What does T-L/GridSync NOT offer?
+### What does T-L/GridSync NOT offer?
 * Version control/history
 
 
