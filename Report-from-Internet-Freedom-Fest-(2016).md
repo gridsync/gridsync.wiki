@@ -1,30 +1,30 @@
 # **What we asked**
 
-I believe GridSync users have a need to ________________________________________
+I believe Tahoe-LAFS/GridSync users have a need to ________________________________________
 
 These needs can be solved by_______________________________________________ 
 
-The #1 benefit users will get out of GridSync is ____________________________________ 
+The #1 benefit users will get out of Tahoe-LAFS/GridSync is ____________________________________ 
 
 Additional benefits will include_________________________________________________
 
-GridSync’s initial users will be ___________________________________________________ 
+Tahoe-LAFS/GridSync’s initial users will be ___________________________________________________ 
 
 We will reach them through _____________________________________________________ 
 
 The people we expect will observe and follow our initial users in their communities will be _
 
-GridSync’s primary competition will be _____________________________________________ 
+Tahoe-LAFS/GridSync’s primary competition will be _____________________________________________ 
 
-We will ensure users use GridSync instead by _______________________________________
+We will ensure users use Tahoe-LAFS/GridSync instead by _______________________________________
 
-GridSync’s biggest risk of failure is ________________________________________________ 
+Tahoe-LAFS/GridSync’s biggest risk of failure is ________________________________________________ 
 
-GridSync can solve this through __________________________________________________ 
+Tahoe-LAFS/GridSync can solve this through __________________________________________________ 
 
 What other things are we assuming that, if proved false, will cause this project to fail? ________ 
 
-We will know GridSync has succeeded when we see __________________________________
+We will know Tahoe-LAFS/GridSync has succeeded when we see __________________________________
 
 # **They responded:**
 
