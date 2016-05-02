@@ -1,30 +1,30 @@
 # **What we asked**
 
-I believe Tahoe-LAFS/GridSync users have a need to ________________________________________
+I believe Tahoe-LAFS/GridSync users have a need to ______________________
 
-These needs can be solved by_______________________________________________ 
+These needs can be solved by ___________________________ 
 
-The #1 benefit users will get out of Tahoe-LAFS/GridSync is ____________________________________ 
+The #1 benefit users will get out of Tahoe-LAFS/GridSync is  ____________________ 
 
-Additional benefits will include_________________________________________________
+Additional benefits will include_____________________________
 
-Tahoe-LAFS/GridSync’s initial users will be ___________________________________________________ 
+Tahoe-LAFS/GridSync’s initial users will be ______________________________ 
 
-We will reach them through _____________________________________________________ 
+We will reach them through _______________________________ 
 
 The people we expect will observe and follow our initial users in their communities will be _
 
-Tahoe-LAFS/GridSync’s primary competition will be _____________________________________________ 
+Tahoe-LAFS/GridSync’s primary competition will be _______________________ 
 
-We will ensure users use Tahoe-LAFS/GridSync instead by _______________________________________
+We will ensure users use Tahoe-LAFS/GridSync instead by _____________________
 
-Tahoe-LAFS/GridSync’s biggest risk of failure is ________________________________________________ 
+Tahoe-LAFS/GridSync’s biggest risk of failure is __________________________ 
 
-Tahoe-LAFS/GridSync can solve this through __________________________________________________ 
+Tahoe-LAFS/GridSync can solve this through ___________________________ 
 
 What other things are we assuming that, if proved false, will cause this project to fail? ________ 
 
-We will know Tahoe-LAFS/GridSync has succeeded when we see __________________________________
+We will know Tahoe-LAFS/GridSync has succeeded when we see __________________
 
 # **They responded:**
 
