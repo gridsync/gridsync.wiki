@@ -1,4 +1,4 @@
-**What we asked**
+# **What we asked**
 
 I believe GridSync users have a need to ________________________________________
 
@@ -26,14 +26,15 @@ What other things are we assuming that, if proved false, will cause this project
 
 We will know GridSync has succeeded when we see __________________________________
 
+# **They responded:**
 
-**"GridSync's initial users will be…"**
+## **"GridSync's initial users will be…"**
 
 Overview:
 * Human rights workers, journalists, activists
 
 
-**"The people we expect will observe and follow our initial users in their communities will be…"**
+## **"The people we expect will observe and follow our initial users in their communities will be…"**
 
 Overview:
 * Journalists
@@ -41,7 +42,7 @@ Overview:
 * Activists and student unions
 
 
-**"GridSync's biggest risk of failure is…"**
+## **"GridSync's biggest risk of failure is…"**
 
 Overview:
 * Failure to achieve a critical mass of users because of:
@@ -52,14 +53,14 @@ Overview:
 * Failure of storage grid or neglect of code
 
 
-**"GridSync's primary competition will be…"**
+## **"GridSync's primary competition will be…"**
 
 Overview:
 * Dropbox, Box, Google Drive, and other commercially-available cloud services
     * or their smaller competitor
 * USB and external drives
 
-**Agenda:**
+# **Agenda:**
 
 * Key user base to focus on is the journalism and human rights work communities. Primarily in Africa.
     * Note specificity of use case
@@ -71,7 +72,7 @@ Overview:
     * Users actually understand that mobile is not secure. Let them make decisions about what they’re using.
         * That’s not your job to decide. They’re going to end up using Dropbox if we don’t do what they want.
     * On-demand internet access in Africa and the Middle East is very rare.
-        *  Also: expensive.
+        * Also: expensive.
         * Also: Slow.
 * Desired features:
     * Can work on shared computers
@@ -80,25 +81,24 @@ Overview:
 * Things not to worry about
     * Keyloggers (that’s the OS’s job; talk to Qubes or Tails)
     * Trust
-
 * Folder sharing:
     * currently long, clickable and/or copy-pasted
     * future solutions: shorter links/codes to send via mobile
 
 
-What does T-L/GridSync offer?
+## What does T-L/GridSync offer?
 * Redundancy
 * Don’t have to trust any host
 * GridSync offers a front-end
 
-What does T-L/GridSync NOT offer?
+## What does T-L/GridSync NOT offer?
 * Version control/history
 
 
 
 Adapted from records posted to [the IFF's "UI and Usability Jam Sessions" wiki page](https://internetfreedomfestival.org/wiki/index.php/UI_and_Usability_Jam_Sessions); modifications made here should be posted back to the IFF wiki.
 
-Links:
+### Links:
 * [GridSync design workshop plans](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/GridSync%20design%20workshop%20plans.pdf) (Gus Andrews)
 * [Gridsync overview slides](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/IFF%202016%20slides.pdf) (Chris Wood)
 
