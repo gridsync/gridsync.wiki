@@ -33,6 +33,8 @@ We will know Tahoe-LAFS/GridSync has succeeded when we see __________________
 * Human rights workers
 * Journalists
 * Activists
+* Persons described in the [post-UI jam adapted personas PDF](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/Post-UI%20Jam%20adapted%20personas.pdf)
+
 
 
 ## **"The people we expect will observe and follow our initial users in their communities will be…"**
@@ -115,6 +117,4 @@ Adapted from records posted to [the IFF's "UI and Usability Jam Sessions" wiki p
 ### Links:
 * [GridSync design workshop plans](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/GridSync%20design%20workshop%20plans.pdf) (Gus Andrews)
 * [Gridsync overview slides](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/IFF%202016%20slides.pdf) (Chris Wood)
-* [Post-UI Jam adapted personas.pdf](https://github.com/gridsync/gridsync/blob/master/misc/IFF%202016/Post-UI%20Jam%20adapted%20personas.pdf)
-
 
