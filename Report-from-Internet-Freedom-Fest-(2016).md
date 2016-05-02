@@ -12,7 +12,7 @@ GridSync’s initial users will be _____________________________________________
 
 We will reach them through _____________________________________________________ 
 
-The people we expect will observe and follow our initial users in their communities will be _________
+The people we expect will observe and follow our initial users in their communities will be _
 
 GridSync’s primary competition will be _____________________________________________ 
 
