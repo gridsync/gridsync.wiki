@@ -132,3 +132,42 @@ https://public.gridsync.io/zh4WrT0/screenshots-feb-17.html
 * "I really like the icon"
 
 
+# Analysis:
+### Outstanding/major issues:
+* Language/concepts:
+    * Unclear: "Storage node", "storage grid”, "storage provider", "introducer fURL"
+* Distinction between application and service/provider:
+    * e.g., "Why is this icon changing to a Least Authority logo?"
+* Invite icon:
+    * Functionality/purpose is unclear in UI
+* Failure cases:
+    * e.g., laptop dying, losing caps.
+* Communication of features:
+    * How do we clarify who is auditing and what it means - "open source" isn't clear.
+    * Unclear from screenshots that files are continuously synced
+    * No explicit indication of encryption process/state
+    * Never says it's encrypted
+
+### Possible solution(s)?
+* Language/concepts:
+    * Explain in clickable help icon/button "(?)"
+    * Explain elsewhere (e.g., website, an animation)
+    * Remove references entirely?
+        * (Does the user need to know, e.g., what a storage grid is to use the application?)
+    * Embed them in familiar context
+    * "Opening wormhole" -> "connecting to provider" (or similar)
+* Distinction between application and service/provider:
+    * Better status/progress hints could help (e.g., "Connecting to Least Authority S4" instead of "Connecting to grid")
+    * Animation during setup showing distinction between application and provider
+* Invite icon:
+    * Provide accompanying label (e.g., "accept invite", "join grid/folder", etc.)
+    * Look for a more appropriate (and freely licensed) icon..
+        * (Currently, there seems to be no commonly-used concept/image for accepting a shared file/folder/invite -- though there are many for sending sharable things to others).
+            * (We also, presumably, want to use wormhole codes for purposes beyond just joining storage grids, e.g., sharing and joining a magic-folder)
+    * Remove entirely. Join new grids via drop-down menu
+* Failure cases:
+    * Provide functionality for "exporting" settings/caps/keys (in encrypted format, of course) and encourage users to backup this "recovery" file
+* Communication of features:
+    * Remind users of continuous sync feature in initial welcome page
+    * Provide indicator in UI ("Lock" icon? Progress bar?) for encryption process
+
