@@ -140,3 +140,38 @@ https://public.gridsync.io/tUh5DRj/screenshots-RightsCon.html
 * Sharing = expectation of trust
 * Should we do 3 sets of screenshots? [Mac, Windows, Linux]
 * Emphasize "password-less" login/connection
+
+
+# Analysis:
+### Outstanding issues:
+* Inconsistent terminology:
+    * Some terminology pairs are being used interchangeably throughout the application (e.g., "syncing"/"up to date" instead of "syncing/synced" or "updating/up to date") which may lead to confusion
+* Accessibility:
+    * Some functionality is available via keyboard only (e.g., pressing Enter/Return to proceed after entering an invite code, pressing Esc to cancel setup) or via mouse only (e.g., dragging and dropping a folder into the main window) when, ideally, all functionality should be accessible via both keyboard and mouse
+* Feature discovery:
+    * Participants understood that they could drag-and-drop folders into the main window but more should be done (e.g., via labels, graphics) to communicate this functionality more explicitly
+* Communication of state:
+    * Participants wanted to see more information within the UI to communicate the state of syncing operations (e.g., via systray icon animations, progress indicators, "time left" estimates, etc.) as well to provide additional reminders to emphasize the "encrypted" status of folders (e.g., green lock icons)
+* Warnings on exit:
+    * Several participants pointed out that Gridsync does not ask for confirmation on exit or provide a warning that quitting will stop sync operations
+
+### Possible solution(s)?
+* Inconsistent terminology:
+    * Use a single pairing of terms ("syncing" and "synced" or "updating" and "up to date") to convey folder state, not two different ones
+* Accessibility:
+    * Add a dedicated "paste" button to paste invite codes into setup form
+    * Add a dedicated "go" button (e.g., right-facing arrow) next to invite code form
+    * Add a dedicated "(X)" button on progress page(s) to cancel setup operation
+    * Add keybind for opening setup form
+    * Add keybind for adding new folder
+* Feature discovery:
+    * Add graphic/label to main/status window explicitly indicating to users that they can drag-and-drop folders to add them
+* Communication of state:
+    * Animate both the systray icon and icons in status window during sync operations
+    * Add state/progress indicators (e.g., "syncing 3 files, 2 mins. remaining") to status window, systray menu, and/or tooltips 
+    * Add "last synced" label to status window, systray menu, and/or tooltips
+    * Add green lock icons in status window to remind users of encrypted status
+* Warnings on exit:
+    * Add a confirmation dialog on exit/quit, warning users that quitting Gridsync will pause syncing operations
+
+
